@@ -1,14 +1,14 @@
 # jemdoc: menu{MENU}{research.html}, nofooter
 ==Jia Zhang - Research
 ~~~
-== Research Interests
-- AI for Education
+== Research Areas
+- AI Agent Governance and Evaluation
 
-- Computer Networks
+- Edge AI and Distributed LLM Systems
 
-- Transport Protocols and Low-Latency Services
+- Intelligent Networked Systems
 
-- Routing Security\n
+- Transport Protocols and Routing Security\n
 
 == Selected Research
 My work focuses on secure, intelligent, and low-latency networked systems. Below are three representative research directions led as first or corresponding author.
