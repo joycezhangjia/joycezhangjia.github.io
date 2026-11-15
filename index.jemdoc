@@ -16,7 +16,10 @@ I'm currently a Research Assistant Professor jointly affiliated with the [https:
 In Summer 2019, I was fortunate to visit [https://www.surrey.ac.uk/ University of Surrey] and worked with Prof. [https://www.surrey.ac.uk/people/ning-wang/ Ning Wang] at [https://www.surrey.ac.uk/institute-communication-systems/5g-innovation-centre/ 5G Innovation Centre]. 
 
 == Research Areas
-My current research focuses on AI agent security and governance, including authorization, policy compliance, vulnerability discovery, and security evaluation, as well as edge AI and distributed LLM systems. I also work on intelligent networked systems, transport protocols, and routing security.
+- *AI Agent Security and Governance* -- authorization, policy compliance, vulnerability discovery, and security evaluation.
+- *Edge AI and Distributed LLM Systems*
+- *Intelligent Networked Systems*
+- *Transport Protocols and Routing Security*
 
 [research.html Explore research projects].
 
